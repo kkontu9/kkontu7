@@ -1,0 +1,212 @@
+h1 {
+    font-family: Helvetica;
+    color: darkgray;
+}
+
+p {
+    color: gray;
+    font-weight: bold;
+    font-family: cursive;
+}
+
+h3 {
+    font-size: larger
+}
+
+h3 {
+    font-style: italic;
+}
+
+.gray-element {
+    background-color: lightgray
+}
+
+li {
+    font-size: x-large;
+}
+
+ol {
+    font-size: xx-large;
+    font-style: unset;
+}
+
+.completed {
+    text-decoration: line-through;
+}
+
+button {
+    color: lightblue;
+}
+
+.text {
+    color: bisque;
+    font-style: italic;
+}
+
+#capital-letter {
+    background-color: blue;
+    font-weight: 600;
+}
+
+#trial {
+    font-weight: bold;
+    color: blue;
+}
+
+#bebe {
+    font-size: 21px;
+    font-family: 'Courier New';
+    font-style: italic;
+    font-weight: bold;
+}
+
+#xvi {
+    height: 80px;
+    width: 100px;
+}
+
+#xvir {
+    height: 200px;
+    width: 150px;
+}
+
+#kontu {
+    font-size: xx-large;
+}
+
+#omariko {
+    width: 300px;
+    background-color: black;
+}
+
+#wuro {
+    width: 310px;
+    background-color: black;
+}
+
+#fc {
+    border: solid;
+}
+
+#nafostarelebi {
+    border-radius: 50px;
+    border: solid 30px black;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+}
+
+#ck {
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+}
+
+#lois {
+    padding: 20px 20px 20px;
+    padding-top: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    border: solid 2px gray;
+    width: 100px;
+    height: 100px;
+    background-color: white;
+}
+
+#ka {
+    height: 50px;
+    background-color: rgb(4, 5, 5);
+    text-align: center;
+}
+
+#bb {
+    padding: 100px 0px 0px 0px;
+    border: solid 2px gray;
+    width: 100px;
+    height: 100px;
+    background-color: azure;
+}
+
+h3 {
+    padding: 50px 0 0 0;
+    background-color: deepskyblue;
+}
+
+#he {
+    text-align: center;
+}
+
+#wuro {
+    padding: 0 75px 0 75px;
+    background-color: skyblue;
+    width: 100px;
+}
+
+#chongo {
+    padding: 0 50px 0 50px;
+    background-color: lightskyblue;
+    width: 100px;
+}
+
+#kuku {
+    padding: 0 25px 0 25px;
+    background-color: lightblue;
+    width: 100px;
+}
+
+#nafo {
+    margin: 0 15px 0 15px;
+    width: 100px;
+    height: 100px;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+    background-color: red;
+    border: solid 5px dimgray;
+}
+
+#stari {
+    margin: 0 15px 0 15px;
+    width: 100px;
+    height: 100px;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+    background-color: red;
+    border: solid 5px dimgray;
+}
+
+
+body {
+    text-align: center;
+}
+
+#rom {
+    margin: 330px 0 0 0;
+    font-size: 8px;
+}
+
+#kk {
+    border-radius: 0 20px 0 20px;
+    -webkit-border-radius: 0 20px 0 20px;
+    -moz-border-radius: 0 20px 0 20px;
+    -ms-border-radius: 0 20px 0 20px;
+    -o-border-radius: 0 20px 0 20px;
+    width: 75px;
+    height: 75px;
+}
+
+#dd {
+    background-color: aliceblue;
+    text-align: center\;
+}
